@@ -1,0 +1,160 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\Debug\AssemblerApplication7.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>AssemblerApplication7.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>AssemblerApplication7.map</FILE>
+  <FILE>AssemblerApplication7.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <hora><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>5</LINE></hora>
+  <minuto><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>6</LINE></minuto>
+  <segundo><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>7</LINE></segundo>
+  <dia><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>9</LINE></dia>
+  <mes><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>10</LINE></mes>
+  <alarma_hora><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>12</LINE></alarma_hora>
+  <alarma_minuto><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>13</LINE></alarma_minuto>
+  <digito1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>15</LINE></digito1>
+  <digito2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>16</LINE></digito2>
+  <digito3><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>17</LINE></digito3>
+  <digito4><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>18</LINE></digito4>
+  <flag_1s><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>20</LINE></flag_1s>
+  <selector_mux><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>21</LINE></selector_mux>
+  <tick_500ms><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>23</LINE></tick_500ms>
+  <tick_1s><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>24</LINE></tick_1s>
+  <estado_dp><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>25</LINE></estado_dp>
+  <alarma_activa><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>27</LINE></alarma_activa>
+  <modo><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>29</LINE></modo>
+  <flags_botones><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>30</LINE></flags_botones>
+  <bloqueo_inicio><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>31</LINE></bloqueo_inicio>
+  <RESET><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>57</LINE></RESET>
+  <ISR_PCINT1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>286</LINE></ISR_PCINT1>
+  <ISR_TMR0><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>337</LINE></ISR_TMR0>
+  <CARGAR_DISPLAY_SEGUN_MODO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>745</LINE></CARGAR_DISPLAY_SEGUN_MODO>
+  <MAIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>189</LINE></MAIN>
+  <REVISAR_RELOJ><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>268</LINE></REVISAR_RELOJ>
+  <REVISAR_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>214</LINE></REVISAR_UP>
+  <ANTIRREBOTE_BOTON><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1103</LINE></ANTIRREBOTE_BOTON>
+  <CAMBIAR_MODO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>813</LINE></CAMBIAR_MODO>
+  <ESPERAR_SOLTAR_MODE><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1117</LINE></ESPERAR_SOLTAR_MODE>
+  <REVISAR_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>232</LINE></REVISAR_DOWN>
+  <MANEJAR_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>828</LINE></MANEJAR_UP>
+  <ESPERAR_SOLTAR_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1124</LINE></ESPERAR_SOLTAR_UP>
+  <REVISAR_OK><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>250</LINE></REVISAR_OK>
+  <MANEJAR_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>940</LINE></MANEJAR_DOWN>
+  <ESPERAR_SOLTAR_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1131</LINE></ESPERAR_SOLTAR_DOWN>
+  <MANEJAR_OK><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1068</LINE></MANEJAR_OK>
+  <ESPERAR_SOLTAR_OK><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1138</LINE></ESPERAR_SOLTAR_OK>
+  <ACTUALIZAR_DISPLAY><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>278</LINE></ACTUALIZAR_DISPLAY>
+  <ACTUALIZAR_TIEMPO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>601</LINE></ACTUALIZAR_TIEMPO>
+  <ACTUALIZAR_LED_MODO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1088</LINE></ACTUALIZAR_LED_MODO>
+  <ISR_PCINT_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>328</LINE></ISR_PCINT_FIN>
+  <CHK_PC1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>304</LINE></CHK_PC1>
+  <CHK_PC2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>312</LINE></CHK_PC2>
+  <CHK_PC3><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>320</LINE></CHK_PC3>
+  <REFRESCAR_DISPLAY><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>418</LINE></REFRESCAR_DISPLAY>
+  <REVISAR_1S><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>386</LINE></REVISAR_1S>
+  <LED_ALARMA_OFF><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>381</LINE></LED_ALARMA_OFF>
+  <LED_ALARMA_APAGAR><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>377</LINE></LED_ALARMA_APAGAR>
+  <LED_ALARMA_DONE><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>384</LINE></LED_ALARMA_DONE>
+  <ISR_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>407</LINE></ISR_FIN>
+  <MOSTRAR_D1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>450</LINE></MOSTRAR_D1>
+  <MOSTRAR_D2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>460</LINE></MOSTRAR_D2>
+  <MOSTRAR_D3><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>491</LINE></MOSTRAR_D3>
+  <MOSTRAR_D4><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>501</LINE></MOSTRAR_D4>
+  <CARGAR_NUMERO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>515</LINE></CARGAR_NUMERO>
+  <DP_NORMAL><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>473</LINE></DP_NORMAL>
+  <FIN_DP_D2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>484</LINE></FIN_DP_D2>
+  <DP_OFF_D2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>481</LINE></DP_OFF_D2>
+  <NUM_0><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>538</LINE></NUM_0>
+  <NUM_1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>544</LINE></NUM_1>
+  <NUM_2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>550</LINE></NUM_2>
+  <NUM_3><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>556</LINE></NUM_3>
+  <NUM_4><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>562</LINE></NUM_4>
+  <NUM_5><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>568</LINE></NUM_5>
+  <NUM_6><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>574</LINE></NUM_6>
+  <NUM_7><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>580</LINE></NUM_7>
+  <NUM_8><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>586</LINE></NUM_8>
+  <NUM_9><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>592</LINE></NUM_9>
+  <CONT_SEG><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>624</LINE></CONT_SEG>
+  <FIN_TIEMPO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>657</LINE></FIN_TIEMPO>
+  <INCREMENTAR_FECHA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>663</LINE></INCREMENTAR_FECHA>
+  <OBTENER_MAX_DIAS><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>701</LINE></OBTENER_MAX_DIAS>
+  <FECHA_OK_IGUAL><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>692</LINE></FECHA_OK_IGUAL>
+  <FECHA_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>693</LINE></FECHA_FIN>
+  <GUARDAR_MES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>688</LINE></GUARDAR_MES>
+  <MES_28><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>721</LINE></MES_28>
+  <MES_30><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>717</LINE></MES_30>
+  <SEPARAR_2_DIG><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>730</LINE></SEPARAR_2_DIG>
+  <DIV10_LOOP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>732</LINE></DIV10_LOOP>
+  <DIV10_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>738</LINE></DIV10_FIN>
+  <DISP_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>768</LINE></DISP_HORA>
+  <DISP_FECHA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>782</LINE></DISP_FECHA>
+  <DISP_ALARMA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>796</LINE></DISP_ALARMA>
+  <GUARDAR_MODO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>821</LINE></GUARDAR_MODO>
+  <MU_CHK3><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>835</LINE></MU_CHK3>
+  <UP_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>863</LINE></UP_HORA>
+  <MU_CHK4><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>840</LINE></MU_CHK4>
+  <UP_MINUTO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>873</LINE></UP_MINUTO>
+  <MU_CHK5><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>845</LINE></MU_CHK5>
+  <UP_DIA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>883</LINE></UP_DIA>
+  <MU_CHK6><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>850</LINE></MU_CHK6>
+  <UP_MES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>898</LINE></UP_MES>
+  <MU_CHK7><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>855</LINE></MU_CHK7>
+  <UP_ALARMA_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>917</LINE></UP_ALARMA_HORA>
+  <MU_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>860</LINE></MU_FIN>
+  <UP_ALARMA_MINUTO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>927</LINE></UP_ALARMA_MINUTO>
+  <SAVE_UP_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>869</LINE></SAVE_UP_HORA>
+  <SAVE_UP_MIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>879</LINE></SAVE_UP_MIN>
+  <SAVE_UP_DIA_IGUAL><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>893</LINE></SAVE_UP_DIA_IGUAL>
+  <SAVE_UP_DIA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>894</LINE></SAVE_UP_DIA>
+  <SAVE_UP_MES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>904</LINE></SAVE_UP_MES>
+  <UP_MES_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>914</LINE></UP_MES_FIN>
+  <SAVE_UP_AH><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>923</LINE></SAVE_UP_AH>
+  <SAVE_UP_AM><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>933</LINE></SAVE_UP_AM>
+  <MD_CHK3><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>947</LINE></MD_CHK3>
+  <DOWN_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>975</LINE></DOWN_HORA>
+  <MD_CHK4><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>952</LINE></MD_CHK4>
+  <DOWN_MINUTO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>988</LINE></DOWN_MINUTO>
+  <MD_CHK5><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>957</LINE></MD_CHK5>
+  <DOWN_DIA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1001</LINE></DOWN_DIA>
+  <MD_CHK6><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>962</LINE></MD_CHK6>
+  <DOWN_MES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1016</LINE></DOWN_MES>
+  <MD_CHK7><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>967</LINE></MD_CHK7>
+  <DOWN_ALARMA_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1039</LINE></DOWN_ALARMA_HORA>
+  <MD_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>972</LINE></MD_FIN>
+  <DOWN_ALARMA_MINUTO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1052</LINE></DOWN_ALARMA_MINUTO>
+  <DEC_HORA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>983</LINE></DEC_HORA>
+  <DEC_MIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>996</LINE></DEC_MIN>
+  <DEC_DIA><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1011</LINE></DEC_DIA>
+  <DEC_MES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1024</LINE></DEC_MES>
+  <AJUSTAR_DIA_DOWN_MES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1028</LINE></AJUSTAR_DIA_DOWN_MES>
+  <DOWN_MES_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1036</LINE></DOWN_MES_FIN>
+  <DEC_AH><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1047</LINE></DEC_AH>
+  <DEC_AM><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1060</LINE></DEC_AM>
+  <HANDLE_OK_FIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1081</LINE></HANDLE_OK_FIN>
+  <LED_MODO_OFF><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1096</LINE></LED_MODO_OFF>
+  <ARB1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1105</LINE></ARB1>
+  <ARB2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1107</LINE></ARB2>
+  <WAIT_REL_MODE><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1118</LINE></WAIT_REL_MODE>
+  <WAIT_REL_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1125</LINE></WAIT_REL_UP>
+  <WAIT_REL_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1132</LINE></WAIT_REL_DOWN>
+  <WAIT_REL_OK><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\proyecto\AssemblerApplication7\AssemblerApplication7\main.asm</FILE><LINE>1139</LINE></WAIT_REL_OK>
+ </LABELS>
+</ASSEMBLER_INFO>
